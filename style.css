@@ -1,0 +1,66 @@
+html { 
+    scroll-behavior: smooth; 
+}
+
+body { 
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; 
+    position: relative; 
+}
+
+section { 
+    scroll-margin-top: 70px; 
+}
+
+.section-padding { 
+    padding-top: 100px; 
+    padding-bottom: 100px; 
+    min-height: 80vh; 
+    display: flex; 
+    align-items: center; 
+}
+
+.hero-section { 
+    height: 100vh; 
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover no-repeat; 
+    background-attachment: fixed; 
+}
+
+.image-placeholder { 
+    height: 400px; 
+    background-color: #e9ecef; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: center; 
+    border: 2px dashed #ced4da; 
+}
+
+.card-img-placeholder { 
+    height: 200px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: center; 
+}
+
+.custom-card { 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.custom-card:hover { 
+    transform: translateY(-10px); 
+    box-shadow: 0 1rem 3rem rgba(0,0,0,.15)!important; 
+}
+
+.navbar-nav .nav-link { 
+    font-weight: 500; 
+    letter-spacing: 1px; 
+    text-transform: uppercase; 
+    font-size: 0.9rem; 
+    transition: color 0.3s ease; 
+}
+
+.navbar-nav .nav-link:hover, 
+.navbar-nav .nav-link.active { 
+    color: #0d6efd !important; 
+}
